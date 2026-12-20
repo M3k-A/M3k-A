@@ -1,0 +1,41 @@
+name: Draw 2025 contribution graph
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-graph-art
+  cancel-in-progress: false
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Configure Git identity
+        run: |
+          git config user.name "M3k-A"
+          git config user.email "botmeka5@gmail.com"
+
+      - name: Install dependencies
+        run: |
+          npm init -y
+          npm pkg set type=module
+          npm install jsonfile moment simple-git
+
+      - name: Generate contribution artwork
+        run: node scripts/contribution-art.js
