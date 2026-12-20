@@ -31,21 +31,8 @@ Most of the time, I choose silence…
 
 <h2 align="left">Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Gʀᴀᴘʜ</h2>
 <div align="center">
-    <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://githubusercontent.com"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://githubusercontent.com"
-  />
-  <img
-    alt="github contribution grid snake animation"
-    src="https://githubusercontent.com"
-  />
-</picture>
-
+    <img src="https://ghchart.rshah.org/A371F7/M3K-A" alt="M3K-A GitHub Contribution Graph" width="100%"/>
+</div>
 
 </div>
 
