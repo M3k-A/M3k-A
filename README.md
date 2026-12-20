@@ -29,11 +29,14 @@ Most of the time, I choose silence…
         alt="GitHub Stats" height="180" style="border-radius: 15px;"/>
 </div>
 
+
+
 <h2 align="left">Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Gʀᴀᴘʜ</h2>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="github-contribution-animation-dark.svg" />
-  <img alt="#M3k-A Contribution Animation" src="github-contribution-animation.svg" width="100%" />
-</picture>
+
+<div align="center">
+    <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="#M3k-A Contribution Snake"/>
+</div>
+
 
 ### Employer?
 > [!IMPORTANT]  
