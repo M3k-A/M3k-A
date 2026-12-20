@@ -31,7 +31,8 @@ Most of the time, I choose silence…
 
 <h2 align="left">Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Gʀᴀᴘʜ</h2>
 <div align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=M3k-A&bg_color=1e1e2e&&color=ffffff&line=c56a90&point=ffeb95&area=false&hide_border=true" border-radius="25">
+    [![Activity Graph](https://vercel.app)](https://github.com/M3k-A/github-readme-activity-graph)
+
 </div>
 
 ### Employer?
