@@ -31,7 +31,7 @@ Most of the time, I choose silence…
 
 <h2 align="left">Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Gʀᴀᴘʜ</h2>
 <div align="center">
-    <img src="https://ghchart.rshah.org/A371F7/M3K-A" alt="M3K-A GitHub Contribution Graph" width="100%"/>
+    <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="Contribution Snake" width="100%"/>
 </div>
 
 </div>
