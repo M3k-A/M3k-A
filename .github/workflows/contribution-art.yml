@@ -35,22 +35,9 @@ jobs:
           git config user.name "M3k-A"
           git config user.email "botmeka5@gmail.com"
 
-      - name: Set up Node.js for 2025 artwork
-        if: inputs.year == '2025'
-        uses: actions/setup-node@v4
-        with:
-          node-version: 22
-
-      - name: Install 2025 script dependencies
-        if: inputs.year == '2025'
-        run: |
-          npm init -y
-          npm pkg set type=module
-          npm install jsonfile moment simple-git
-
       - name: Draw 2025 contribution artwork
         if: inputs.year == '2025'
-        run: node scripts/contribution-art.js
+        run: bash scripts/contribution-art-2025.sh
 
       - name: Draw 2026 contribution artwork
         if: inputs.year == '2026'
