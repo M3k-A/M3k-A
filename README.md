@@ -30,11 +30,10 @@ Most of the time, I choose silence…
 </div>
 
 <h2 align="left">Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Gʀᴀᴘʜ</h2>
-<div align="center">
-    <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="Contribution Snake" width="100%"/>
-</div>
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="github-contribution-animation-dark.svg" />
+  <img alt="#M3k-A Contribution Animation" src="github-contribution-animation.svg" width="100%" />
+</picture>
 
 ### Employer?
 > [!IMPORTANT]  
